@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECH-VOID | Premium Gaming & PC Components</title>
+  <meta name="description" content="Premium futuristic gaming computer and laptop online store.">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="spinner"></div>
+    <div class="loading-text">INITIALIZING...</div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#" class="logo">TECH-<span>VOID</span></a>
+
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#categories" class="nav-link">Categories</a></li>
+        <li class="nav-item"><a href="#products" class="nav-link">Products</a></li>
+        <li class="nav-item"><a href="#setup" class="nav-link">Setup</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+      </ul>
+
+      <div class="nav-icons">
+        <button class="icon-btn search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+        <button class="icon-btn cart-btn" aria-label="Shopping Cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="hamburger" aria-label="Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Cart Sidebar -->
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="close-cart" aria-label="Close Cart"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items">
+      <!-- Cart items will be added here via JS -->
+      <p class="empty-cart-msg">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span class="total-price">$0.00</span>
+      </div>
+      <button class="btn btn-primary checkout-btn">Checkout</button>
+    </div>
+  </aside>
+  <div class="cart-overlay"></div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="particles" id="particles-js"></div>
+      <div class="hero-content container">
+        <div class="hero-text">
+          <h2 class="subtitle">Next-Gen Performance</h2>
+          <h1 class="title">ELEVATE YOUR <br><span class="typing-text"></span></h1>
+          <p class="description">Discover the ultimate gaming experience with our premium selection of high-performance
+            laptops, custom PC components, and cutting-edge accessories.</p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn btn-primary glow-effect">Shop Now <i class="fas fa-arrow-right"></i></a>
+            <a href="#setup" class="btn btn-secondary">Explore Setups</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+            alt="High performance gaming laptop floating" class="floating-img">
+          <div class="glow-circle"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories section-padding">
+      <div class="container">
+        <div class="section-title">
+          <h2>EXPLORE <span class="text-gradient">CATEGORIES</span></h2>
+        </div>
+        <div class="category-grid">
+          <article class="category-card reveal">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Gaming Laptops</h3>
+            <p>Unleash portable power</p>
+          </article>
+          <article class="category-card reveal">
+            <i class="fas fa-briefcase"></i>
+            <h3>Office Laptops</h3>
+            <p>Productivity on the go</p>
+          </article>
+          <article class="category-card reveal">
+            <i class="fas fa-microchip"></i>
+            <h3>Graphics Cards</h3>
+            <p>Next-level rendering</p>
+          </article>
+          <article class="category-card reveal">
+            <i class="fas fa-memory"></i>
+            <h3>RAM & Storage</h3>
+            <p>Lightning fast memory</p>
+          </article>
+          <article class="category-card reveal">
+            <i class="fas fa-headset"></i>
+            <h3>Accessories</h3>
+            <p>Complete your setup</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section id="products" class="products section-padding">
+      <div class="container">
+        <div class="section-title">
+          <h2>FEATURED <span class="text-gradient">PRODUCTS</span></h2>
+        </div>
+
+        <div class="product-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="laptops">Laptops</button>
+          <button class="filter-btn" data-filter="components">Components</button>
+          <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+
+        <div class="product-grid">
+          <!-- Product Card 1 -->
+          <article class="product-card reveal" data-category="laptops">
+            <div class="product-badge">-15%</div>
+            <div class="product-img">
+              <img
+                src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Void Blade Gaming Laptop">
+              <div class="quick-view">
+                <button class="btn btn-icon"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+              <h3 class="product-title">Void Blade X15</h3>
+              <div class="product-price">
+                <span class="price">$1,499</span>
+                <span class="old-price">$1,799</span>
+              </div>
+              <button class="btn btn-add-cart">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+            </div>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="product-card reveal" data-category="components">
+            <div class="product-img">
+              <img
+                src="https://images.unsplash.com/photo-1591488320449-011701bb6704?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="RTX 4090 Graphics Card">
+              <div class="quick-view">
+                <button class="btn btn-icon"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <h3 class="product-title">Nvidia RTX 4090</h3>
+              <div class="product-price">
+                <span class="price">$1,599</span>
+              </div>
+              <button class="btn btn-add-cart">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+            </div>
+          </article>
+
+          <!-- Product Card 3 -->
+          <article class="product-card reveal" data-category="accessories">
+            <div class="product-badge new">NEW</div>
+            <div class="product-img">
+              <img
+                src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Pro Gaming Mouse">
+              <div class="quick-view">
+                <button class="btn btn-icon"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="far fa-star"></i>
+              </div>
+              <h3 class="product-title">Viper Pro Wireless</h3>
+              <div class="product-price">
+                <span class="price">$129</span>
+              </div>
+              <button class="btn btn-add-cart">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+            </div>
+          </article>
+
+          <!-- Product Card 4 -->
+          <article class="product-card reveal" data-category="accessories">
+            <div class="product-img">
+              <img
+                src="https://images.unsplash.com/photo-1599669817239-44d5c9527ecf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Mechanical Gaming Keyboard">
+              <div class="quick-view">
+                <button class="btn btn-icon"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+              <h3 class="product-title">Apex RGB Mechanical</h3>
+              <div class="product-price">
+                <span class="price">$159</span>
+              </div>
+              <button class="btn btn-add-cart">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gaming Setup Section -->
+    <section id="setup" class="setup-section section-padding">
+      <div class="setup-overlay"></div>
+      <div class="container">
+        <div class="setup-content reveal">
+          <h2>THE ULTIMATE <span class="text-gradient">BATTLESTATION</span></h2>
+          <p>Immerse yourself in our custom-built gaming setups designed for maximum performance, aesthetic brilliance,
+            and unmatched ergonomics.</p>
+          <button class="btn btn-primary glow-effect">View Setups</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="features section-padding">
+      <div class="container">
+        <div class="section-title">
+          <h2>WHY CHOOSE <span class="text-gradient">US</span></h2>
+        </div>
+        <div class="features-grid">
+          <article class="feature-box reveal">
+            <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+            <h3>Fast Delivery</h3>
+            <p>Lightning-fast shipping directly to your doorstep.</p>
+          </article>
+          <article class="feature-box reveal">
+            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Genuine Products</h3>
+            <p>100% authentic hardware from top brands.</p>
+          </article>
+          <article class="feature-box reveal">
+            <div class="feature-icon"><i class="fas fa-lock"></i></div>
+            <h3>Secure Payments</h3>
+            <p>Encrypted and safe checkout process.</p>
+          </article>
+          <article class="feature-box reveal">
+            <div class="feature-icon"><i class="fas fa-headset"></i></div>
+            <h3>24/7 Support</h3>
+            <p>Expert technical support available anytime.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section section-padding">
+      <div class="container stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="15000">0</div>
+          <div class="stat-text">Happy Customers</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="45000">0</div>
+          <div class="stat-text">Units Sold</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="50">0</div>
+          <div class="stat-text">Top Brands</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="10">0</div>
+          <div class="stat-text">Years Experience</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding">
+      <div class="container">
+        <div class="section-title">
+          <h2>CUSTOMER <span class="text-gradient">REVIEWS</span></h2>
+        </div>
+        <div class="testimonial-slider reveal">
+          <article class="testimonial-card active">
+            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">"The shipping was incredibly fast, and the packaging was super secure. My new
+              RTX 4090 arrived in perfect condition. Highly recommend TECH-VOID!"</p>
+            <div class="client-info">
+              <img
+                src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+                alt="Client Avatar" class="client-img">
+              <div>
+                <h4 class="client-name">Alex Mercer</h4>
+                <span class="client-role">Pro Gamer</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter section-padding">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <h2>STAY <span class="text-gradient">UPDATED</span></h2>
+          <p>Subscribe to our newsletter for exclusive deals, new arrivals, and tech news.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault();">
+            <label for="email" class="sr-only">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary glow-effect">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#" class="logo">TECH-<span>VOID</span></a>
+          <p class="footer-desc">Your ultimate destination for premium gaming gear, custom PC builds, and
+            high-performance laptops.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#">Gaming Laptops</a></li>
+            <li><a href="#">PC Components</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">Monitors</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul class="contact-info">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Cyber Street, Neo City</li>
+            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+            <li><i class="fas fa-envelope"></i> support@tech-void.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TECH-VOID. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
